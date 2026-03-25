@@ -1,0 +1,42 @@
+/* This styles the whole page */
+body {
+    
+    font-family: Arial, sans-serif; 
+    background-image: url(images/background\ image.png);
+    background-size: cover; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    height: 100vh; 
+    margin: 0; 
+}
+
+/* This styles the login box */
+.login-box {
+    background-color: white; 
+    padding: 30px; 
+    border-radius: 10px; 
+    width: 300px; 
+    text-align: center; 
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1); 
+
+}
+
+/* This changes how the username and password boxes look */
+input {
+    width: 90%; 
+    padding: 10px;
+    margin: 10px 0; 
+    border-radius: 5px;
+    border: 1px solid #ccc; 
+}
+
+/* This is the logg inn button at the bottom */
+button {
+    width: 100%;
+    padding: 10px; 
+    background-color: #004a9f; 
+    color: white; 
+    border: none; 
+    border-radius: 5px;
+}
